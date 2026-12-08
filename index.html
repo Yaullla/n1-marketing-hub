@@ -1,0 +1,60 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>№1 Marketing Hub | Публичное демо</title><style>*{box-sizing:border-box}body{margin:0;background:#eff4f6;color:#14232e;font:16px/1.5 system-ui, sans-serif}header{background:#14232e;color:#f6f8fa}header>div,main{max-width:1160px;margin:auto;padding:24px}header strong{letter-spacing:.12em;font-size:.82rem;color:#a9d8e7}h1{font-size:clamp(2rem,6vw,4rem);line-height:1.05;margin:.4em 0 .2em}header p{max-width:700px;margin:0 0 14px}h2{margin:.15em 0}.panel{border:1px solid #d3e0e6;border-radius:16px;background:#fff;padding:20px;margin:16px 0}.toprow,.actions,.pub-tools{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.toprow{justify-content:space-between}.muted{color:#48606c}.warning{background:#e5f3f7;padding:10px 13px;border-radius:8px}.tablewrap{overflow:auto}table{border-collapse:collapse;width:100%;text-align:left;min-width:580px}td,th{padding:10px;border-bottom:1px solid #e3ebef}input,select,button,textarea{font:inherit;border:1px solid #a8bdc8;border-radius:8px;padding:.5em .65em;color:#14232e;background:#fff}button{cursor:pointer}.primary{color:white;background:#14232e}.pub-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}label{display:block}input,select,textarea{display:block;max-width:100%;width:100%;margin-top:.35em}form .actions{margin-top:12px}.steps{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}.steps span{padding:.4em .8em;border:1px solid #a9d8e7;border-radius:24px;background:#203642}.pub-tools a,a{color:#184e65}header a{color:#a9d8e7}details{margin-bottom:15px}footer{padding:0 4px 20px;color:#48606c}@media(max-width:680px){header>div,main{padding:16px}.panel{padding:15px}.pub-grid{grid-template-columns:1fr}}</style></head><body><header><div><strong>СЕВЕРНАЯ ТОЧНОСТЬ · ПУБЛИЧНАЯ ДЕМО-ВЕРСИЯ</strong><h1>№1 Marketing Hub</h1><p>От исходного видео до черновиков для Reels, Telegram и Shorts. В этой версии можно попробовать очередь; отправка на площадки отключена.</p><div class="steps"><span>01 · Сюжет и таймкоды</span><span>02 · Монтаж и субтитры</span><span>03 · Тексты и проверка</span><span>04 · План публикации</span></div><a href="N1-Marketing-Hub-Public.zip" download>Скачать публичный ZIP</a></div></header><main><section class="screen" id="publisher">
+<div class="panel">
+ <div class="toprow"><div><h2>Публикации по проектам</h2><p class="muted">Редактируйте тексты, площадку и план. Время в очереди указано по Салехарду (UTC+5).</p></div><div class="actions"><button type="button" id="pub-export">Скачать JSON</button><label>Загрузить свою копию JSON <input id="pub-import" type="file" accept=".json,application/json"></label></div></div>
+ <p class="warning">Автопубликация отключена. Аккаунты площадок не подключены. Даты в списке сами ничего не публикуют.</p>
+ <p id="pub-state" class="muted" aria-live="polite"></p>
+ <label>Показывать площадку <select id="pub-filter"><option value="">Все</option><option>ВК</option><option>Telegram</option><option>YouTube</option><option>Instagram</option><option>Авито</option><option>Другая</option></select></label>
+ <div class="tablewrap"><table><thead><tr><th>Проект / материал</th><th>Площадка</th><th>План (UTC+5)</th><th>Отметка</th><th>Действия</th></tr></thead><tbody id="pub-list"></tbody></table></div>
+</div>
+<div class="panel">
+ <h2 id="pub-edit-heading">Новый материал</h2>
+ <form id="pub-form">
+  <div class="pub-grid">
+   <label>Проект <input id="pub-project" maxlength="100" required></label>
+   <label>Название публикации <input id="pub-title" maxlength="180" required></label>
+   <label>Площадка <select id="pub-channel" required><option>ВК</option><option>Telegram</option><option>YouTube</option><option>Instagram</option><option>Авито</option><option>Другая</option></select></label>
+   <label>Страница или канал (HTTPS) <input id="pub-url" maxlength="400" type="url" placeholder="https://…"></label>
+   <label>Дата и время по Салехарду <input id="pub-date" type="datetime-local"></label>
+   <label>Отметка <select id="pub-status"><option>Черновик</option><option>Готов к проверке</option><option>Отложен вручную</option><option>Опубликован вручную</option></select></label>
+  </div>
+  <label>Текст <textarea id="pub-text" rows="6" maxlength="12000" required></textarea></label>
+  <div class="actions"><button type="submit" class="primary">Сохранить в очередь</button><button type="button" id="pub-clear">Новый черновик</button></div>
+ </form>
+</div>
+</section>
+<div class="panel"><h2>Как подключится видеопроцесс</h2><ol><li>Из исходников и расшифровки выберите фрагменты и соберите короткую историю.</li><li>Смонтируйте вертикальный ролик и проверьте русские субтитры в <a href="https://www.capcut.com/mcp/chatgpt" rel="noopener">CapCut для ChatGPT / Codex</a>.</li><li>Подготовьте отдельные тексты: подпись Reels, пост Telegram, заголовок и описание Shorts.</li><li>Утвердите черновики. Реальный автовыпуск требует закрытого сервера и отдельно подключённых аккаунтов.</li></ol><details><summary>Что сохраняется в демо?</summary>Только изменения в вашем браузере. Для переноса используйте JSON. Не вставляйте токены, личные данные или неопубликованные материалы.</details></div><footer>Публичная песочница · синтетическое видео · без отправки и аналитики</footer></main><script>(()=>{
+const by=id=>document.getElementById(id), key='n1-public-demo-queue-v1';
+const channels=['ВК','Telegram','YouTube','Instagram','Авито','Другая'];
+const statuses=['Черновик','Готов к проверке','Отложен вручную','Опубликован вручную'];
+const seed=[{"id": "demo-ig", "project": "Демо: короткое видео", "title": "Instagram · Reels", "channel": "Instagram", "url": "", "date": "", "status": "Черновик", "text": "История в одном абзаце: действие, один наблюдаемый факт и вопрос зрителю. Это синтетический пример, не публикация.", "media": "sample.mp4"}, {"id": "demo-tg", "project": "Демо: короткое видео", "title": "Telegram · пост с видео", "channel": "Telegram", "url": "", "date": "", "status": "Черновик", "text": "Добавьте короткий контекст: что происходит, где снято и почему этот момент важен. Это синтетический пример.", "media": "sample.mp4"}, {"id": "demo-yt", "project": "Демо: короткое видео", "title": "YouTube · Shorts", "channel": "YouTube", "url": "", "date": "", "status": "Черновик", "text": "Заголовок: короткая история из трёх кадров. Описание: пояснение к ролику и ссылка на источник, если он есть.", "media": "sample.mp4"}];
+const media=new Map(seed.map(p=>[p.media,p.media]));
+const fields=['project','title','channel','url','date','status','text'];
+let rows=[], selected=null, saved=true;
+function normalize(obj){
+ if(!obj||typeof obj!=='object') throw Error('Запись должна быть объектом');
+ const limits={id:100,project:100,title:180,channel:30,url:400,date:40,status:40,text:12000,media:120};
+ const p={}; for(const [k,n] of Object.entries(limits)){if(typeof obj[k]!=='string'||obj[k].length>n) throw Error('Проверьте поля записи');p[k]=obj[k].trim();}
+ if(!/^[a-z0-9-]+$/.test(p.id)||!p.title||!p.project||!p.text||!channels.includes(p.channel)||!statuses.includes(p.status)) throw Error('Проверьте обязательные поля');
+ if(p.media&&!media.has(p.media)) throw Error('Неизвестное вложение');
+ if(p.date&&!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}$/.test(p.date)) throw Error('Проверьте дату');
+ if(p.url){let u;try{u=new URL(p.url);}catch{throw Error('Проверьте ссылку на площадку');}if(u.protocol!=='https:'||u.username||u.password)throw Error('Нужна HTTPS-ссылка без логина и пароля');p.url=u.href;}
+ return p;
+}
+function parse(json){if(json?.format!=='n1-queue-1'||!Array.isArray(json.posts)||json.posts.length>500)throw Error('Нужен корректный экспорт очереди (до 500 записей)');const z=json.posts.map(normalize);if(new Set(z.map(p=>p.id)).size!==z.length)throw Error('В файле повторяются записи');return z;}
+try{const raw=localStorage.getItem(key);rows=raw?parse(JSON.parse(raw)):seed.map(normalize);}catch{rows=seed.map(normalize);saved=false;}
+function say(t){by('pub-state').textContent=t;}
+function write(){try{localStorage.setItem(key,JSON.stringify({format:'n1-queue-1',timezone:'Asia/Yekaterinburg',posts:rows}));saved=true;}catch{saved=false;}}
+function btn(label,fn){const b=document.createElement('button');b.type='button';b.textContent=label;b.onclick=fn;return b;}
+function link(label,href,download=false){const a=document.createElement('a');a.textContent=label;a.href=href;if(download)a.download='';else{a.target='_blank';a.rel='noopener noreferrer';}return a;}
+function render(){const body=by('pub-list');body.replaceChildren();const v=by('pub-filter').value;const show=rows.filter(p=>!v||v===p.channel).sort((a,b)=>(a.date||'9999').localeCompare(b.date||'9999'));for(const p of show){const tr=body.insertRow();for(const s of [p.project+' / '+p.title,p.channel,p.date.replace('T',' ')||'Без даты',p.status])tr.insertCell().textContent=s;const c=tr.insertCell();c.className='pub-tools';c.append(btn('Открыть черновик',()=>edit(p)));if(p.media)c.append(link('MP4','Media/'+p.media,true));if(p.url)c.append(link('На площадку',p.url));}
+ if(!show.length){let c=body.insertRow().insertCell();c.colSpan=5;c.textContent='Нет записей для этой площадки.';}
+ say(rows.length+' в очереди · '+(saved?'изменения хранятся в этом браузере':'хранилище недоступно, скачайте JSON'));
+}
+function edit(p){selected=p;for(const f of fields)by('pub-'+f).value=p?.[f]??(f==='channel'?'ВК':f==='status'?'Черновик':'');by('pub-edit-heading').textContent=p?'Редактировать черновик':'Новый материал';by('pub-title').focus();}
+by('pub-clear').onclick=()=>edit(null);by('pub-filter').onchange=render;
+by('pub-form').onsubmit=e=>{e.preventDefault();try{const p=Object.fromEntries(fields.map(f=>[f,by('pub-'+f).value]));p.id=selected?.id||('draft-'+(crypto.randomUUID?.()||Date.now().toString(36)+'-'+Math.random().toString(36).slice(2)));p.media=selected?.media||'';const n=normalize(p);if(!selected&&rows.length>=500)throw Error('Очередь уже содержит 500 записей');rows=selected?rows.map(x=>x.id===n.id?n:x):[...rows,n];write();render();edit(n);say(saved?'Сохранено в локальной очереди. В площадку ничего не отправлено.':'В браузере не сохранено. Скачайте JSON.');}catch(err){say(err.message);}};
+by('pub-export').onclick=()=>{const url=URL.createObjectURL(new Blob([JSON.stringify({format:'n1-queue-1',timezone:'Asia/Yekaterinburg',posts:rows},null,2)],{type:'application/json'}));const a=link('Скачать',url,true);a.download='N1-queue-backup.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);};
+by('pub-import').onchange=async e=>{const file=e.target.files[0];try{if(!file)return;if(file.size>8000000)throw Error('Размер файла не должен превышать 8 МБ');const incoming=parse(JSON.parse(await file.text()));const map=new Map(rows.map(p=>[p.id,p]));for(const p of incoming)if(!map.has(p.id))map.set(p.id,p);if(map.size>500)throw Error('Итоговая очередь превышает 500 записей');rows=[...map.values()];write();render();say('Добавлены новые записи. Существующие записи не изменены.');}catch(err){say('Импорт не выполнен: '+err.message);}finally{e.target.value='';}};
+render();
+})();
+</script></body></html>
